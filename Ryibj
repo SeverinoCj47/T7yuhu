@@ -1,0 +1,7 @@
+//profile-title: base64:8J+UpSBYVU5JSklGSUVEIFdBUlAg8J+UpQ==  // 🧬 UNIFIED WARP 🧬
+//profile-update-interval: 24
+//subscription-userinfo: upload=0; download=0; total=10737418240000000; expire=2546249531
+//support-url: https://t.me/hiddify
+//profile-web-page-url: https://hiddify.com
+
+warp://core@188.114.97.170:894?ifp=30-60&ifps=45-90&ifpd=5-10&ifpm=m4#warpCore🇩🇪&&detour=warp://edge@188.114.97.170:894?obfs=tls;host=cloudflare.com#stealthEdge&&fallback=warp://direct@auto?ifpm=m4#LocalIP&&detour=warp://fallback@auto?obfs=tls;host=bing.com#WarpFallback✅&&fallback=warp://lite@auto?ifp=10-20&ifps=40-100&ifpd=10-20#LiteChain&&fallback=warp://mid@auto?ifp=10-20&ifps=40-100&ifpd=30-200#MidChain&&fallback=warp://heavy@auto?ifp=10-20&ifps=40-100&ifpd=300-500#HeavyChain&&fallback=warp://altlite@auto?ifp=5-10&ifps=40-100&ifpd=10-20#AltLite&&fallback=warp://altmid@auto?ifp=5-10&ifps=40-100&ifpd=30-50#AltMid&&fallback=warp://altheavy@auto?ifp=5-10&ifps=40-100&ifpd=300-500#AltHeavy
